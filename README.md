@@ -12,6 +12,7 @@
   <img alt="Claude Code 2.1.287+" src="https://img.shields.io/badge/Claude%20Code-2.1.287%2B-6fd8ff">
   <img alt="No network calls" src="https://img.shields.io/badge/network-none-6fd8ff">
   <img alt="Unofficial fan project" src="https://img.shields.io/badge/fan%20project-unofficial-e2403a">
+  <a href="https://www.claudemod.com/mods/clarvis"><img alt="Listed on ClaudeMod" src="https://img.shields.io/badge/Listed%20on-ClaudeMod-10b981?style=flat-square"></a>
   <a href="https://github.com/shahsanket2107/clarvis/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/shahsanket2107/clarvis?style=social"></a>
 </p>
 
